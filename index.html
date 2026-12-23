@@ -407,6 +407,25 @@ footer{font-size:12.5px;opacity:.6;margin-top:80px;padding-top:24px;border-top:1
  body{padding-bottom:80px}
 }
 
+/* 첫 화면 입체 움직임: 보고서·휴대폰·말풍선이 앞뒤로 떨어져 보이게 */
+.hero.full .bgimg .vis{overflow:visible;perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.hero.full .bgimg .vis:active{cursor:grabbing}
+.stage3{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(var(--ry,0)*-1deg)) rotateY(calc(var(--rx,0)*1deg));will-change:transform}
+.stage3 .dash{transform:translateZ(-50px)}
+.stage3 .vp{transform:translateZ(95px)}
+.stage3 .chip.c1{transform:translateZ(135px)}
+.stage3 .chip.c2{transform:translateZ(60px);top:auto;bottom:18%;right:6%}
+@media (max-width:900px){
+ .hero.full .bgimg .vis{display:block;left:0;right:0;top:0;width:100%;height:290px;min-height:0}
+ .hero.full .wrap{padding-top:306px}
+ .stage3 .dash{left:9%;top:18px;width:60%}
+ .stage3 .dbody{padding:12px}.stage3 .dtop{padding:9px 12px}.stage3 .chart{margin:10px 0 0;height:52px}
+ .stage3 .vp{right:10%;top:66px;width:25%}.stage3 .vs{padding:16px 10px}.stage3 .vs b{font-size:13px}.stage3 .vt{top:10px;left:8px}
+ .stage3 .chip.c1{left:6%;bottom:14px}
+ .stage3 .chip.c2{right:5%;top:16px;bottom:auto}
+ .hero.full .sticker{display:none}
+}
+
 /* plans: 마우스 따라 기울기 + 테두리 빛 */
 .plan{--rx:0deg;--ry:0deg;--ty:0px;--mx:50%;--my:50%;transform-style:preserve-3d}
 .plans .plan.rv.in{transform:perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--ty));transition:opacity .8s,transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
@@ -507,7 +526,7 @@ fbq('init',id);fbq('track','PageView');})();
 <header class="nav"><div class="wrap"><a class="logo" href="#">사장<em>마케팅</em></a>
 <nav><a href="#who">누가 하나요</a><a href="#plans">요금</a><a href="#steps">진행 순서</a><a href="#faq">자주 묻는 질문</a></nav>
 <a class="cta sm" href="#contact">상담 문의</a></div></header>
-<section class="hero full" style="padding:0"><div class="bgimg"><div class="vis"><div class="dash"><div class="dtop"><i></i><i></i><i></i><span>월간 보고서 · 예시 화면</span></div><div class="dbody"><div class="tiles"><div class="tl"><span>도달</span><i style="width:78%"></i></div><div class="tl"><span>영상 조회</span><i style="width:64%"></i></div><div class="tl"><span>광고 클릭</span><i style="width:52%"></i></div><div class="tl"><span>전화·길찾기</span><i style="width:40%"></i></div></div><div class="chart"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="ar" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14 L300,90 L0,90Z"/><path class="ln" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14"/></svg></div><ul class="todo"><li><b>✓</b>릴스 업로드</li><li><b>✓</b>광고 소재 교체</li><li><b>✓</b>광고비 정리</li><li><b>✓</b>월간 보고</li></ul></div></div><div class="vp"><div class="vs g1"><span class="vt">릴스</span><b>이번 주 신메뉴</b><span class="vb"></span><span class="vb s"></span></div></div><span class="chip c1">● 이번 주 업로드</span><span class="chip c2">광고 세팅 완료</span></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>장사를 아는 사람이<br><span class="hl">마케팅을 합니다.</span></h1><div style="height:22px"></div><p class="lead">릴스·쇼츠 제작, SNS 채널 운영, 메타 AI 광고, 가게 홈페이지까지 한 곳에서 맡습니다. 대구에서 가게를 10년째 운영하며 직접 써 본 방법만 씁니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>무료 계정 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금 보기</a></div><p class="free">인스타 주소만 보내 주시면 고칠 점 세 가지를 무료로 알려 드립니다. 맡기지 않으셔도 됩니다.</p></div></section>
+<section class="hero full" style="padding:0"><div class="bgimg"><div class="vis" id="vis3"><div class="stage3"><div class="dash"><div class="dtop"><i></i><i></i><i></i><span>월간 보고서 · 예시 화면</span></div><div class="dbody"><div class="tiles"><div class="tl"><span>도달</span><i style="width:78%"></i></div><div class="tl"><span>영상 조회</span><i style="width:64%"></i></div><div class="tl"><span>광고 클릭</span><i style="width:52%"></i></div><div class="tl"><span>전화·길찾기</span><i style="width:40%"></i></div></div><div class="chart"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="ar" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14 L300,90 L0,90Z"/><path class="ln" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14"/></svg></div><ul class="todo"><li><b>✓</b>릴스 업로드</li><li><b>✓</b>광고 소재 교체</li><li><b>✓</b>광고비 정리</li><li><b>✓</b>월간 보고</li></ul></div></div><div class="vp"><div class="vs g1"><span class="vt">릴스</span><b>이번 주 신메뉴</b><span class="vb"></span><span class="vb s"></span></div></div><span class="chip c1">● 이번 주 업로드</span><span class="chip c2">광고 세팅 완료</span></div></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>장사를 아는 사람이<br><span class="hl">마케팅을 합니다.</span></h1><div style="height:22px"></div><p class="lead">릴스·쇼츠 제작, SNS 채널 운영, 메타 AI 광고, 가게 홈페이지까지 한 곳에서 맡습니다. 대구에서 가게를 10년째 운영하며 직접 써 본 방법만 씁니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>무료 계정 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금 보기</a></div><p class="free">인스타 주소만 보내 주시면 고칠 점 세 가지를 무료로 알려 드립니다. 맡기지 않으셔도 됩니다.</p></div></section>
 <div class="tick" aria-hidden="true"><div class="in">가게 홈페이지 제작<i>●</i>유튜브 쇼츠 관리<i>●</i>릴스 제작<i>●</i>SNS 채널 운영<i>●</i>메타 AI 광고<i>●</i>맛집 방송 섭외<i>●</i>가게 홈페이지 제작<i>●</i>유튜브 쇼츠 관리<i>●</i>릴스 제작<i>●</i>SNS 채널 운영<i>●</i>메타 AI 광고<i>●</i>맛집 방송 섭외<i>●</i>가게 홈페이지 제작<i>●</i>유튜브 쇼츠 관리<i>●</i>릴스 제작<i>●</i>SNS 채널 운영<i>●</i>메타 AI 광고<i>●</i>맛집 방송 섭외<i>●</i>가게 홈페이지 제작<i>●</i>유튜브 쇼츠 관리<i>●</i>릴스 제작<i>●</i>SNS 채널 운영<i>●</i>메타 AI 광고<i>●</i>맛집 방송 섭외<i>●</i></div></div>
 <div class="trust"><div class="wrap">
  <div class="s"><b><span data-count="10">10</span><small>년차</small></b><span class="lb">가게 운영</span></div>
@@ -738,4 +757,18 @@ document.getElementById("admLink").addEventListener("click",function(e){e.preven
 if(location.hash==="#admin")admin();
 addEventListener("hashchange",function(){if(location.hash==="#admin")admin()});
 })();</script>
+<script>
+/* 첫 화면 입체 움직임: 가만히 두면 천천히, 마우스를 올리거나 손가락으로 당기면 따라 움직임 */
+(()=>{const v=document.getElementById('vis3');if(!v)return;const st=v.firstElementChild,RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let x=-9,y=3,tx=x,ty=y,hold=0,on=true,sx=0,sy=0,bx=0,by=0,drag=false;const cl=(n,m)=>Math.max(-m,Math.min(m,n));
+ const put=()=>{st.style.setProperty('--rx',x.toFixed(2));st.style.setProperty('--ry',y.toFixed(2))};put();if(RM)return;
+ const hero=v.closest('.hero');
+ hero.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=hero.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*30;ty=((e.clientY-r.top)/r.height-.5)*14;hold=performance.now()+1200});
+ v.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;drag=true;sx=e.clientX;sy=e.clientY;bx=tx;by=ty});
+ v.addEventListener('pointermove',e=>{if(!drag)return;tx=cl(bx+(e.clientX-sx)*.16,24);ty=cl(by+(e.clientY-sy)*.06,9);hold=performance.now()+1200});
+ ['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>drag=false));
+ new IntersectionObserver(es=>{const w=on;on=es[0].isIntersecting;if(on&&!w)requestAnimationFrame(tick)}).observe(v);
+ function tick(t){if(!on)return;if(t>hold){tx=Math.sin(t/2100)*11;ty=Math.cos(t/2900)*4}x+=(tx-x)*.06;y+=(ty-y)*.06;put();requestAnimationFrame(tick)}
+ requestAnimationFrame(tick)})();
+</script>
 </body></html>
