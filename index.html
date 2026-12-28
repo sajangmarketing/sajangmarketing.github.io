@@ -459,6 +459,7 @@ footer{font-size:12.5px;opacity:.6;margin-top:80px;padding-top:24px;border-top:1
 #askOut.sent{display:block;background:var(--ac);color:#0A0A0A;font-weight:700;font-size:15px;white-space:normal}
 #askOut.fail{display:block;background:#3a1515;color:#ffb4b4;white-space:normal}
 #ask button[disabled]{opacity:.6;cursor:wait}
+@media(max-width:760px){.doing{grid-template-columns:1fr 1fr!important;gap:10px!important}.doing article{padding:18px 14px!important}.doing article h3{font-size:16px!important}.doing article p{font-size:13px!important;line-height:1.55}.doing article:last-child{grid-column:1/3}}
 #ask .kkbtn{display:flex;justify-content:center;align-items:center;padding:14px;border-radius:6px;background:#FEE500;color:#191919;font-weight:800;font-size:15px}
 .fixbar .cta.kk{background:#FEE500;color:#191919}
 .dx{margin-top:22px;border:1px dashed var(--line);border-radius:14px;padding:26px 28px}
@@ -535,10 +536,7 @@ fbq('init',id);fbq('track','PageView');})();
  <div class="s"><b><span data-count="3">3</span><small>단계</small></b><span class="lb">가격 모두 공개</span></div>
 </div></div>
 <section class="wake"><div class="wrap"><h2 class="rv">살아남는 가게는<br><span class="hl">지금 움직입니다.</span></h2><p class="rv">손님은 이미 휴대폰으로 가게를 고릅니다. 빠른 가게는 벌써 시작했습니다.</p></div></section>
-<section><div class="wrap">
- <div class="sh rv"><p class="eyebrow">사장님 고민</p><h2>대행 맡기기 전에<br>이런 걱정 하셨죠?</h2><p>같은 걱정을 해 본 가게 운영자로서 이렇게 운영합니다.</p></div>
- <div class="pains"><div class="pain rv"><p class="q">장사하면서 찍을 시간이 없다</p><p class="a">가게에 직접 가서 찍고, 기획·편집·자막·음악까지 해서 올립니다.</p></div><div class="pain rv"><p class="q">메타 AI 광고비가 어디 쓰였는지 모르겠다</p><p class="a">메타 AI 광고비는 사장님 카드로 직접 결제합니다. 매달 얼마 쓰고 몇 명이 봤는지 숫자로 보고합니다.</p></div><div class="pain rv"><p class="q">몇 달 약정에 묶일까 걱정된다</p><p class="a">한 달 단위입니다. 위약금이 없습니다.</p></div><div class="pain rv"><p class="q">그만두면 계정과 영상은 어떻게 되나</p><p class="a">처음부터 사장님 계정에 올리고, 영상 원본도 드립니다. 모두 사장님 것입니다.</p></div></div>
-</div></section>
+
 <section id="doing" class="alt"><div class="wrap">
  <div class="sh rv"><p class="eyebrow">제 가게에서 지금 하는 일</p><h2>사장님 가게에 해 드릴 일을<br>제 가게에서 먼저 하고 있습니다.</h2></div>
  <div class="doing"><article class="rv"><span class="num">01</span><h3>릴스 제작</h3><p>직접 나오는 영상, AI 영상, 메뉴 소개 영상을 기획·촬영·편집해서 올리고 있습니다.</p></article><article class="rv"><span class="num">02</span><h3>유튜브 쇼츠 관리</h3><p>같은 영상을 쇼츠에 맞게 다듬어 예약 공개로 올립니다.</p></article><article class="rv"><span class="num">03</span><h3>SNS 채널 운영</h3><p>인스타그램·스레드·페이스북에 본문과 해시태그를 써서 채널마다 맞춰 올립니다.</p></article><article class="rv"><span class="num">04</span><h3>메타 AI 광고</h3><p>인스타·페이스북 광고를 지점별로 따로 돌립니다. 광고를 누르면 가게 홈페이지가 바로 열리게 해 두었습니다.</p></article><article class="rv"><span class="num">05</span><h3>가게 홈페이지 제작</h3><p>메뉴·가격·지도·전화 버튼이 한 화면에 있는 제 가게 홈페이지를 만들어 쓰고 있습니다.</p></article></div>
@@ -602,41 +600,22 @@ fbq('init',id);fbq('track','PageView');})();
  </div>
 </div></section>
 
-<div class="band"><div class="bt"><div class="wrap"><p>촬영은 사장님 가게에서, 보고는 숫자로.</p></div></div></div>
+
 <section id="plans"><div class="wrap">
  <div class="sh rv"><p class="eyebrow">요금</p><h2>한 달 단위, 세 가지입니다.</h2><p>부가세 별도. 메타 AI 광고비는 요금에 들어 있지 않고 사장님 카드로 직접 결제합니다.</p></div>
- <form id="pick" class="pickbox rv" onsubmit="return false"><div><h3>우리 가게엔 어떤 게 맞을까?</h3>
-  <label><input type="checkbox" name="much"> 영상을 한 달 10편 넘게 올리고 싶다</label>
-  <label><input type="checkbox" name="ad"> 인스타·페북 광고까지 맡기고 싶다</label>
-  <label><input type="checkbox" name="web"> 가게 홈페이지가 없거나 오래됐다</label></div>
-  <div id="pickOut"></div></form>
+
  <div class="plans"><div class="plan rv" data-p="기본"><h3>기본</h3><p class="tag">릴스 중심</p><p class="price">550,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>8편 (AI 영상 1편 포함)</span></li><li><span>사진·카드 게시물</span><span>4건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타</span></li><li><span>월간 보고</span><span>보고서</span></li></ul><a class="cta ghost" href="#contact">기본 단계로 상담 ↗</a></div><div class="plan rec rv" data-p="성장"><span class=badge>추천</span><h3>성장</h3><p class="tag">릴스 + 메타 AI 광고</p><p class="price">990,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>12편 (AI 영상 2편 포함)</span></li><li><span>사진·카드 게시물</span><span>6건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 1회 조정</span></li><li><span>월간 보고</span><span>보고서 + 통화</span></li></ul><a class="cta" href="#contact">성장 단계로 상담 ↗</a></div><div class="plan rv" data-p="올인원"><h3>올인원</h3><p class="tag">릴스 + 광고 + 홈페이지</p><p class="price">1,490,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>16편 (AI 영상 4편 포함)</span></li><li><span>사진·카드 게시물</span><span>8건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드·유튜브 쇼츠</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 2회 조정</span></li><li><span>가게 홈페이지</span><span>제작 + 매월 수정</span></li><li><span>월간 보고</span><span>보고서 + 방문 미팅</span></li></ul><a class="cta ghost" href="#contact">올인원 단계로 상담 ↗</a></div></div>
  <p class="note">대구 밖 촬영 출장비, 맛집 방송 섭외는 따로 협의합니다. 항목 추가·변경도 협의 후 조정합니다.</p>
 </div></section>
-<section class="alt"><div class="wrap">
- <div class="sh rv"><p class="eyebrow">약속</p><h2>세 가지는 꼭 지킵니다.</h2></div>
- <div class="prom">
-  <div class="rv"><span class="num">01</span><h3>한 달 단위, 위약금 0원</h3><p>마음에 안 드시면 다음 달 안 하시면 됩니다. 장기 약정을 받지 않습니다.</p></div>
-  <div class="rv"><span class="num">02</span><h3>메타 AI 광고비는 사장님 카드로</h3><p>사장님 계정에서 직접 결제합니다. 저는 관리 권한만 받고, 쓴 돈은 언제든 확인하실 수 있습니다.</p></div>
-  <div class="rv"><span class="num">03</span><h3>계정과 영상은 사장님 것</h3><p>처음부터 사장님 계정에 올리고 영상 원본도 드립니다. 그만두셔도 그대로 쓰시면 됩니다.</p></div>
- </div>
-</div></section>
-<section><div class="wrap">
- <div class="sh rv"><p class="eyebrow">맞는 가게</p><h2>솔직하게 말씀드립니다.</h2></div>
- <div class="fit"><div class="rv"><h3>이런 가게에 맞습니다</h3><ul><li>사장님이 매장에 자주 계시고, 영상에 직접 나와도 괜찮은 가게</li><li>인스타 계정은 있는데 올릴 게 없어서 멈춘 가게</li><li>광고를 해 보고 싶은데 어디서부터 할지 모르는 가게</li><li>전국 어디든 (대구 밖은 출장비 협의)</li></ul></div><div class="rv no"><h3>이런 경우엔 안 맞습니다</h3><ul><li>한 달 만에 매출이 오르는 걸 보장받고 싶은 경우</li><li>올리기 전에 확인할 시간이 전혀 없는 경우</li><li>제 가게 근처 고깃집</li></ul></div></div>
-</div></section>
+
+
 <section id="faq" class="alt"><div class="wrap" style="max-width:860px">
  <div class="sh rv"><p class="eyebrow">자주 묻는 질문</p><h2>먼저 물어보시는 것들</h2></div>
- <div class="faq"><button>계약 기간이 있나요?</button><p>한 달 단위입니다. 위약금은 없습니다. 마음에 안 드시면 다음 달 안 하시면 됩니다.</p></div><div class="faq"><button>메타 AI 광고비도 요금에 들어 있나요?</button><p>아니요. 메타 AI 광고비는 사장님 계정에서 사장님 카드로 직접 결제합니다. 저는 관리 권한만 받고, 쓴 돈은 언제든 직접 확인하실 수 있습니다. 처음엔 하루 1만~2만 원을 권합니다.</p></div><div class="faq"><button>영상과 계정은 누구 것인가요?</button><p>모두 사장님 것입니다. 그만두셔도 그대로 쓰시면 됩니다.</p></div><div class="faq"><button>대구 밖도 되나요?</button><p>됩니다. 전국 어디든 갑니다. 대구 밖은 촬영 출장비만 따로 협의합니다.</p></div><div class="faq"><button>매출이 오른다고 보장하나요?</button><p>조회수·매출은 보장하지 않습니다. 대신 매달 숫자로 그대로 보고드립니다.</p></div>
+ <div class="faq"><button>계약 기간이 있나요?</button><p>한 달 단위입니다. 위약금은 없습니다. 마음에 안 드시면 다음 달 안 하시면 됩니다.</p></div><div class="faq"><button>메타 AI 광고비도 요금에 들어 있나요?</button><p>아니요. 메타 AI 광고비는 사장님 계정에서 사장님 카드로 직접 결제합니다. 저는 관리 권한만 받고, 쓴 돈은 언제든 직접 확인하실 수 있습니다. 처음엔 하루 1만~2만 원을 권합니다.</p></div><div class="faq"><button>영상과 계정은 누구 것인가요?</button><p>모두 사장님 것입니다. 그만두셔도 그대로 쓰시면 됩니다.</p></div><div class="faq"><button>대구 밖도 되나요?</button><p>됩니다. 전국 어디든 갑니다. 대구 밖은 촬영 출장비만 따로 협의합니다.</p></div><div class="faq"><button>어떻게 진행되나요?</button><p>상담 → 가게 방문 → 첫 달 계획·촬영 → 올리기 전 사장님 확인 → 매달 숫자 보고 순서입니다. 모든 게시물은 사장님이 확인하신 것만 올립니다.</p></div><div class="faq"><button>어떤 가게에 맞나요?</button><p>사장님이 매장에 자주 계시고, 인스타는 있는데 올릴 게 없어 멈춘 가게, 광고를 어디서부터 할지 모르는 가게에 맞습니다. 한 달 만에 매출 보장을 원하시거나 올리기 전 확인할 시간이 전혀 없으면 맞지 않습니다. 제 가게 근처 고깃집은 맡지 않습니다.</p></div><div class="faq"><button>맛집 방송 섭외도 되나요?</button><p>따로 상담합니다. 비용과 일정은 협의하고, 출연 여부는 방송사가 정합니다.</p></div><div class="faq"><button>매출이 오른다고 보장하나요?</button><p>조회수·매출은 보장하지 않습니다. 대신 매달 숫자로 그대로 보고드립니다.</p></div>
 </div></section>
-<section id="steps"><div class="wrap">
- <div class="sh rv"><p class="eyebrow">진행 순서</p><h2>이렇게 진행합니다.</h2></div>
- <ol class="steps"><li class="rv"><span class="num">01</span><h3>상담</h3><p>가게 위치, 메뉴, 지금 하고 있는 홍보를 듣습니다.</p></li><li class="rv"><span class="num">02</span><h3>가게 방문</h3><p>직접 가서 메뉴와 매장을 보고, 사장님 이야기를 듣습니다.</p></li><li class="rv"><span class="num">03</span><h3>첫 달 계획·촬영</h3><p>올릴 영상과 광고 계획을 정하고 촬영합니다.</p></li><li class="rv"><span class="num">04</span><h3>올리기 전 확인</h3><p>모든 게시물은 사장님께 먼저 보여 드리고, 확인받은 것만 올립니다.</p></li><li class="rv"><span class="num">05</span><h3>매달 숫자 보고</h3><p>조회수, 메타 AI 광고비, 전화·길찾기 수를 숫자로 보고합니다.</p></li></ol>
- <div class="tv rv"><div><h3>맛집 방송 섭외</h3><p>맛집 프로그램 섭외도 따로 상담합니다. 비용과 일정은 협의하고, 출연 여부는 방송사가 정합니다.</p></div><a class="cta" style="background:var(--bg);color:var(--fg)" href="#contact">문의하기 ↗</a></div>
-</div></section>
-<section class="alt"><div class="wrap">
- <div class="sh rv"><p class="eyebrow">업체 고를 때</p><h2>어디에 맡기든<br>이 여섯 가지는 물어보세요.</h2></div>
- <table class="chk"><thead><tr><th>물어볼 것</th><th>사장마케팅</th></tr></thead><tbody><tr class="rv"><td>가격을 홈페이지에 공개하나요?</td><td>세 단계 모두 이 페이지에 적어 두었습니다.</td></tr><tr class="rv"><td>약정이 있나요?</td><td>없습니다. 한 달 단위, 위약금 0원.</td></tr><tr class="rv"><td>메타 AI 광고비는 누가 결제하나요?</td><td>사장님 카드로 사장님 계정에서 직접.</td></tr><tr class="rv"><td>촬영하러 직접 오나요?</td><td>대구는 방문 촬영이 요금에 들어 있습니다.</td></tr><tr class="rv"><td>메타 AI 광고(인스타·페북)도 돌려 주나요?</td><td>성장·올인원 단계에 세팅과 운영이 들어 있습니다.</td></tr><tr class="rv"><td>직접 가게를 해 봤나요?</td><td>지금 대구에서 고깃집을 직접 운영하고 있습니다.</td></tr></tbody></table>
+
+
+<section><div class="wrap">
  <div class="diag rv"><div><h3>인스타 주소만 보내 주세요.</h3><p>지금 가게 계정을 보고 고치면 좋을 점 세 가지를 무료로 알려 드립니다. 맡기지 않으셔도 됩니다.</p></div><a class="cta" href="#contact">무료 계정 진단 받기 ↗</a></div>
  <div class="dx rv"><p class="dxh">무료 진단은 이렇게 드립니다 <span>예시 · 실제 가게가 아닙니다</span></p>
   <ol>
