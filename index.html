@@ -521,13 +521,63 @@ fbq('init',id);fbq('track','PageView');})();
 @keyframes bump{40%{transform:scale(1.05)}100%{transform:none}}
 @media(max-width:760px){.dstat b{font-size:20px}.dstat{gap:6px}.dstat div{padding:12px 8px}.direct{grid-template-columns:1fr;gap:30px}.flows{gap:10px}.flow{padding:16px 10px;min-height:360px}.stp b{font-size:13.5px}.stp span{font-size:11.5px}}
 </style>
+<style>.hv .hv{position:absolute;inset:0}
+.hv .ex{font-style:normal;font-size:10px;font-weight:800;background:#FF7A1A;color:#0A0A0A;padding:2px 7px;border-radius:20px;margin-left:auto}
+.hv .ph{position:absolute;border-radius:30px;padding:7px;background:linear-gradient(145deg,#2a2a2a,#0b0b0b);box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 60px -10px rgba(255,122,26,.45);z-index:2}
+.hv .phs{aspect-ratio:9/16;border-radius:24px;overflow:hidden;position:relative;background:#000}
+.hv .phs video,.hv .phs img{width:100%;height:100%;object-fit:cover;display:block}
+.hv .phs:after{content:"";position:absolute;top:8px;left:50%;translate:-50% 0;width:34%;height:14px;border-radius:10px;background:#000}
+.hv .rp{position:absolute;background:rgba(255,255,255,.96);color:#111;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.4);overflow:hidden;font-size:12px}
+.hv .rph{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #eee;color:#666}
+.hv .rph i{width:8px;height:8px;border-radius:50%;background:#ddd}
+.hv .rph span{margin-left:8px;font-weight:700;color:#333}
+.hv .rpk{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px 0}
+.hv .rpk div{border:1px solid #eee;border-radius:8px;padding:9px 10px}
+.hv .rpk span{display:block;font-size:11px;color:#777}
+.hv .rpk b{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums}
+.hv .rpc{margin:10px 14px 0;height:70px}
+.hv .rpc svg{width:100%;height:100%}
+.hv .rpc .l{fill:none;stroke:#FF7A1A;stroke-width:2.5;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.2s .4s ease-out forwards}
+.hv .rpc .a{fill:#FF7A1A;opacity:0;animation:fade 1s 1.8s forwards}
+.hv .rpb{padding:10px 14px 14px;display:grid;gap:6px}
+.hv .rpb span{display:block;position:relative;font-size:11px;color:#555;height:15px;line-height:15px}
+.hv .rpb span:before{content:"";position:absolute;left:62px;right:0;top:4px;height:7px;border-radius:4px;background:#f1f1f1}
+.hv .rpb span:after{content:"";position:absolute;left:62px;top:4px;height:7px;border-radius:4px;background:#FF7A1A;width:0;animation:grow 1.4s .6s ease-out forwards}
+.hv .rpb span{--w:50%}
+
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:.14}}
+
+@keyframes grow{to{width:calc((100% - 62px)*var(--wn,.6))}}
+.hv .tag{position:absolute;z-index:3;background:#fff;color:#111;font-size:12.5px;font-weight:800;padding:9px 14px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3);white-space:nowrap;animation:bob 4s ease-in-out infinite}
+.hv .tag.o{background:#FF7A1A;color:#0A0A0A}
+.hv .tag.d{background:#151515;color:#fff;border:1px solid rgba(255,255,255,.15)}
+.hv .tag.g{color:#1a8f3c}
+
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+@keyframes pop{0%{opacity:0;transform:translateY(14px) scale(.9)}12%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+
+
+.hv .r1{left:4%;top:16%;width:58%}
+.hv .p1{right:7%;top:12%;width:34%;max-width:250px}
+.hv .t1{left:30%;bottom:9%}
+.hv .t2{left:2%;top:7%;animation-delay:-2s}
+@media(max-width:760px){.hv .r1{left:5%;top:16px;width:58%;transform:scale(.82);transform-origin:top left}
+.hv .r1 .rpb{display:none}
+.hv .p1{right:7%;top:8px;width:31%}
+.hv .t1{left:4%;bottom:6px;font-size:11px;padding:7px 11px}
+.hv .t2{display:none}}</style>
 </head><body>
 
 <div class="topline">내 가게로 먼저 해 보고, <b>효과 본 것만</b> 해 드립니다</div>
 <header class="nav"><div class="wrap"><a class="logo" href="#">사장<em>마케팅</em></a>
 <nav><a href="#who">누가 하나요</a><a href="#plans">요금</a><a href="#diag">무료 진단</a><a href="#faq">자주 묻는 질문</a></nav>
 <a class="cta sm" href="#contact">상담 문의</a></div></header>
-<section class="hero full" style="padding:0"><div class="bgimg"><div class="vis" id="vis3"><div class="stage3"><div class="dash"><div class="dtop"><i></i><i></i><i></i><span>월간 보고서 · 예시 화면</span></div><div class="dbody"><div class="tiles"><div class="tl"><span>도달</span><i style="width:78%"></i></div><div class="tl"><span>영상 조회</span><i style="width:64%"></i></div><div class="tl"><span>광고 클릭</span><i style="width:52%"></i></div><div class="tl"><span>전화·길찾기</span><i style="width:40%"></i></div></div><div class="chart"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="ar" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14 L300,90 L0,90Z"/><path class="ln" d="M0,78 C40,72 60,74 90,60 S150,44 180,46 S240,22 300,14"/></svg></div><ul class="todo"><li><b>✓</b>릴스 업로드</li><li><b>✓</b>광고 소재 교체</li><li><b>✓</b>광고비 정리</li><li><b>✓</b>월간 보고</li></ul></div></div><div class="vp"><div class="vs g1"><span class="vt">릴스</span><b>이번 주 신메뉴</b><span class="vb"></span><span class="vb s"></span></div></div><span class="chip c1">● 이번 주 업로드</span><span class="chip c2">광고 세팅 완료</span></div></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>장사를 아는 사람이<br><span class="hl">마케팅을 합니다.</span></h1><div style="height:22px"></div><p class="lead">릴스·쇼츠 제작, SNS 채널 운영, 메타 AI 광고, 가게 홈페이지까지 한 곳에서 맡습니다. 대구에서 가게를 10년째 운영하며 직접 써 본 방법만 씁니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>무료 계정 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금 보기</a></div><p class="free">인스타 주소만 보내 주시면 고칠 점 세 가지를 무료로 알려 드립니다. 맡기지 않으셔도 됩니다.</p></div></section>
+<section class="hero full" style="padding:0"><div class="bgimg"><div class="vis" id="vis3"><div class="stage3"><div class="hv hv1"><div class="rp r1"><div class="rph"><i></i><i></i><i></i><span>월간 보고서</span><em class="ex">예시</em></div>
+<div class="rpk"><div><span>도달</span><b data-n="12480">0</b></div><div><span>영상 조회</span><b data-n="8920">0</b></div><div><span>전화·길찾기</span><b data-n="146">0</b></div><div><span>상담 문의</span><b data-n="9">0</b></div></div>
+<div class="rpc"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="a" d="M0,80 C40,74 60,76 90,62 S150,46 180,48 S240,24 300,12 L300,90 L0,90Z"/><path class="l" d="M0,80 C40,74 60,76 90,62 S150,46 180,48 S240,24 300,12"/></svg></div>
+<div class="rpb"><span style="--w:78%">릴스</span><span style="--w:56%">광고</span><span style="--w:40%">홈페이지</span></div></div><div class="ph p1"><div class="phs"><video class="hvid" src="shorts/hero_kd.mp4" poster="shorts/hero_kd.jpg" muted loop playsinline autoplay preload="auto"></video></div></div><span class="tag o t1">▶ 촬영 없이 만든 광고 영상</span><span class="tag g t2">● 이번 주 업로드 완료</span></div></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>장사를 아는 사람이<br><span class="hl">마케팅을 합니다.</span></h1><div style="height:22px"></div><p class="lead">릴스·쇼츠 제작, SNS 채널 운영, 메타 AI 광고, 가게 홈페이지까지 한 곳에서 맡습니다. 대구에서 가게를 10년째 운영하며 직접 써 본 방법만 씁니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>무료 계정 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금 보기</a></div><p class="free">인스타 주소만 보내 주시면 고칠 점 세 가지를 무료로 알려 드립니다. 맡기지 않으셔도 됩니다.</p></div></section>
 <div class="trust"><div class="wrap">
  <div class="s"><b><span data-count="10">10</span><small>년차</small></b><span class="lb">가게 운영</span></div>
  <div class="s"><b><span data-count="4">4</span><small>년차</small></b><span class="lb">고깃집 직접 운영</span></div>
@@ -748,4 +798,5 @@ addEventListener("hashchange",function(){if(location.hash==="#admin")admin()});
  function tick(t){if(!on)return;if(t>hold){tx=Math.sin(t/2100)*11;ty=Math.cos(t/2900)*4}x+=(tx-x)*.06;y+=(ty-y)*.06;put();requestAnimationFrame(tick)}
  requestAnimationFrame(tick)})();
 </script>
-</body></html>
+<script>(()=>{const go=()=>document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('ko-KR');if(k<1)requestAnimationFrame(f)})(t0)});setTimeout(go,300);
+document.querySelectorAll('.rpb span').forEach(s=>{const w=parseFloat(getComputedStyle(s).getPropertyValue('--w'))/100;s.style.setProperty('--wn',w)});})();</script></body></html>
