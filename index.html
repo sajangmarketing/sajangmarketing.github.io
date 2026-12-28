@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="ko"><head><script>/* 들어오자마자 화면이 저절로 아래로 내려가지 않게: 주소 끝 #칸 이름 무시, 손대기 전 6초 동안 저절로 생긴 스크롤·커서는 첫 화면으로 되돌림 */(function(){var h=location.hash;if(h&&h!=="#admin")history.replaceState(null,"",location.pathname+location.search);if("scrollRestoration" in history)history.scrollRestoration="manual";
-var t0=Date.now(),me=false,mine=function(){me=true};["touchstart","pointerdown","wheel","keydown","mousedown"].forEach(function(n){addEventListener(n,mine,{passive:true,capture:true})});
-var de=document.documentElement;de.style.scrollBehavior="auto";
-function back(){if(me||Date.now()-t0>6000)return;var a=document.activeElement;if(a&&a!==document.body&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))a.blur();if(scrollY>40)scrollTo(0,0)}
-addEventListener("scroll",back,{passive:true});addEventListener("focusin",function(){if(!me&&Date.now()-t0<6000)setTimeout(back,0)},true);
-addEventListener("load",function(){if(!me)scrollTo(0,0)});setTimeout(function(){de.style.scrollBehavior=""},6000);mine=function(){me=true;de.style.scrollBehavior=""};})();</script><meta charset="utf-8">
+<html lang="ko"><head><script>/* 손님이 직접 내리기 전까지 첫 화면에 머물게: 주소 끝 #칸 이름 무시, 손대기 전 저절로 생긴 스크롤·입력칸 커서는 첫 화면으로 되돌림(뒤로 가기로 돌아온 때는 그대로) */(function(){var nv=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(nv&&nv.type==="back_forward")return;
+var h=location.hash;if(h&&h!=="#admin")history.replaceState(null,"",location.pathname+location.search);if(location.hash==="#admin")return;
+var me=false,de=document.documentElement;de.style.scrollBehavior="auto";
+function mine(){if(me)return;me=true;de.style.scrollBehavior=""}
+["touchstart","pointerdown","wheel","keydown","mousedown"].forEach(function(n){addEventListener(n,mine,{passive:true,capture:true})});
+function back(){if(me)return;var a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))a.blur();if(scrollY>40)scrollTo(0,0)}
+addEventListener("scroll",back,{passive:true});
+addEventListener("focusin",function(e){if(me)return;if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))setTimeout(back,0);else mine()},true);
+addEventListener("load",function(){if(!me)scrollTo(0,0)});})();</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>사장마케팅 · 장사를 아는 사람이 마케팅을 합니다</title>
 <meta property="og:title" content="사장마케팅 · 장사를 아는 사람이 마케팅을 합니다">
