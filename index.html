@@ -569,7 +569,20 @@ fbq('init',id);fbq('track','PageView');})();
 .hv .p1{right:7%;top:8px;width:31%}
 .hv .t1{left:4%;bottom:6px;font-size:11px;padding:7px 11px}
 .hv .t2{display:none}}</style>
-</head><body>
+<style>#plans .wrap{max-width:1400px}
+#plans .plans{grid-template-columns:repeat(3,1fr) 1.15fr}
+#plans .one{border-style:dashed;border-color:rgba(255,122,26,.6)}
+#plans .ol{list-style:none;margin:0;padding:0;flex:1}
+#plans .ol li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+#plans .ol a{font-weight:800;font-size:15px}
+#plans .ol .od{font-size:12px;opacity:.6;line-height:1.45}
+#plans .ol a:after{content:" ↗";color:var(--ac)}
+#plans .ol .pz{align-self:flex-start;font-size:12.5px}
+@media(max-width:1100px){#plans .plans{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){#plans .plans{grid-template-columns:1fr}}
+#plans .pz,#one .pz{display:inline-block;font-weight:700;color:var(--ac);border:1px dashed currentColor;border-radius:6px;padding:2px 8px;font-size:.88em;align-self:flex-start}
+#one .pz.pzok,#plans .pz.pzok{border-style:solid;background:var(--ac);color:#0A0A0A}
+.smx{display:block;font-size:12px;opacity:.6}</style></head><body>
 
 <div class="topline">내 가게로 먼저 해 보고, <b>효과 본 것만</b> 해 드립니다</div>
 <header class="nav"><div class="wrap"><a class="logo" href="#">사장<em>마케팅</em></a>
@@ -583,7 +596,7 @@ fbq('init',id);fbq('track','PageView');})();
  <div class="s"><b><span data-count="10">10</span><small>년차</small></b><span class="lb">가게 운영</span></div>
  <div class="s"><b><span data-count="4">4</span><small>년차</small></b><span class="lb">고깃집 직접 운영</span></div>
  <div class="s"><b>0<small>원</small></b><span class="lb">위약금 · 한 달 단위</span></div>
- <div class="s"><b><span data-count="3">3</span><small>단계</small></b><span class="lb">가격 모두 공개</span></div>
+ <div class="s"><b><span data-count="3">3</span><small>가지</small></b><span class="lb">월 관리 가격 모두 공개</span></div>
 </div></div>
 <section class="wake"><div class="wrap"><h2 class="rv">살아남는 가게는<br><span class="hl">지금 움직입니다.</span></h2><p class="rv">손님은 이미 휴대폰으로 가게를 고릅니다. 빠른 가게는 벌써 시작했습니다.</p></div></section>
 
@@ -653,9 +666,9 @@ fbq('init',id);fbq('track','PageView');})();
 
 
 <section id="plans"><div class="wrap">
- <div class="sh rv"><p class="eyebrow">요금</p><h2>한 달 단위, 세 가지입니다.</h2><p>부가세 별도. 메타 AI 광고비는 요금에 들어 있지 않고 사장님 카드로 직접 결제합니다.</p></div>
+ <div class="sh rv"><p class="eyebrow">요금</p><h2>월 관리, 세 가지입니다.</h2><p>부가세 별도. 메타 AI 광고비는 요금에 들어 있지 않고 사장님 카드로 직접 결제합니다. 하나만 맡기시려면 단일 상품을 보세요.</p></div>
 
- <div class="plans"><div class="plan rv" data-p="기본"><h3>기본</h3><p class="tag">릴스 중심</p><p class="price">550,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>8편 (AI 영상 1편 포함)</span></li><li><span>사진·카드 게시물</span><span>4건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타</span></li><li><span>월간 보고</span><span>보고서</span></li></ul><a class="cta ghost" href="#contact">기본 단계로 상담 ↗</a></div><div class="plan rec rv" data-p="성장"><span class=badge>추천</span><h3>성장</h3><p class="tag">릴스 + 메타 AI 광고</p><p class="price">990,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>12편 (AI 영상 2편 포함)</span></li><li><span>사진·카드 게시물</span><span>6건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 1회 조정</span></li><li><span>월간 보고</span><span>보고서 + 통화</span></li></ul><a class="cta" href="#contact">성장 단계로 상담 ↗</a></div><div class="plan rv" data-p="올인원"><h3>올인원</h3><p class="tag">릴스 + 광고 + 홈페이지</p><p class="price">1,490,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>16편 (AI 영상 4편 포함)</span></li><li><span>사진·카드 게시물</span><span>8건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드·유튜브 쇼츠</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 2회 조정</span></li><li><span>가게 홈페이지</span><span>제작 + 매월 수정</span></li><li><span>월간 보고</span><span>보고서 + 방문 미팅</span></li></ul><a class="cta ghost" href="#contact">올인원 단계로 상담 ↗</a></div></div>
+ <div class="plans"><div class="plan rv" data-p="기본"><h3>기본</h3><p class="tag">릴스 중심</p><p class="price">550,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>8편 (AI 영상 1편 포함)</span></li><li><span>사진·카드 게시물</span><span>4건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타</span></li><li><span>월간 보고</span><span>보고서</span></li></ul><a class="cta ghost" href="#contact">월 관리 기본 상담 ↗</a></div><div class="plan rec rv" data-p="성장"><span class=badge>추천</span><h3>성장</h3><p class="tag">릴스 + 메타 AI 광고</p><p class="price">990,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>12편 (AI 영상 2편 포함)</span></li><li><span>사진·카드 게시물</span><span>6건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 1회 조정</span></li><li><span>월간 보고</span><span>보고서 + 통화</span></li></ul><a class="cta" href="#contact">월 관리 성장 상담 ↗</a></div><div class="plan rv" data-p="올인원"><h3>올인원</h3><p class="tag">릴스 + 광고 + 홈페이지</p><p class="price">1,490,000<small>원 / 월</small></p><ul><li><span>가게 방문 촬영</span><span>월 1회</span></li><li><span>릴스·쇼츠 제작</span><span>16편 (AI 영상 4편 포함)</span></li><li><span>사진·카드 게시물</span><span>8건</span></li><li><span>SNS 관리 (본문·업로드)</span><span>인스타·스레드·유튜브 쇼츠</span></li><li><span>메타 AI 광고 (인스타·페북)</span><span>세팅·주 2회 조정</span></li><li><span>가게 홈페이지</span><span>제작 + 매월 수정</span></li><li><span>월간 보고</span><span>보고서 + 방문 미팅</span></li></ul><a class="cta ghost" href="#contact">월 관리 올인원 상담 ↗</a></div><div class="plan one rv"><h3>단일 상품</h3><p class="tag">하나만 맡기기</p><ul class="ol"><li><a href="#contact" data-one="AI 광고 영상 20초">AI 광고 영상 20초</a><span class="od">기획 · 목소리 · 세로 영상 20초</span><b class="pz pzok">한 번 10만 원</b></li><li><a href="#contact" data-one="우리 가게 노래">우리 가게 노래</a><span class="od">가사 · 노래 30초 · 세로 영상 20초</span><b class="pz pzok">한 번 15만 원</b></li><li><a href="#contact" data-one="메타 AI 광고 한 달 운영">메타 AI 광고 한 달 운영</a><span class="od">첫 달 AI 광고 영상 1편 포함 · 광고 세팅 · 주 1회 조정 · 월 1회 보고</span><b class="pz pzok">월 40만 원</b></li><li><a href="#contact" data-one="가게 홈페이지 만들기">가게 홈페이지 만들기</a><span class="od">한 장짜리 화면 · 메뉴·사진 · 전화·길찾기 버튼</span><b class="pz pzok">기본 100만 원부터 · 상담 후 결정</b></li></ul><a class="cta ghost" href="#contact" data-one="단일 상품">단일 상품 상담 ↗</a></div></div>
  <p class="note">대구 밖 촬영 출장비, 맛집 방송 섭외는 따로 협의합니다. 항목 추가·변경도 협의 후 조정합니다.</p>
 </div></section>
 
@@ -706,9 +719,9 @@ fbq('init',id);fbq('track','PageView');})();
   var ad=f.ad.checked, web=f.web.checked, much=f.much.checked;
   var p, why;
   if(web){p='올인원';why='홈페이지가 없거나 오래됐다면 올인원에 제작과 매월 수정이 들어 있습니다.';}
-  else if(ad||much){p='성장';why=ad?'광고까지 맡기시려면 메타 AI 광고 운영이 들어간 성장 단계가 맞습니다.':'영상을 한 달 10편 넘게 원하시면 12편이 들어간 성장 단계가 맞습니다.';}
-  else {p='기본';why='처음이라 인스타 영상부터 해 보시려면 기본 단계로 시작하셔도 됩니다.';}
-  out.innerHTML='<b>'+p+'</b> 단계를 권합니다.<br><span>'+why+'</span>';
+  else if(ad||much){p='성장';why=ad?'광고까지 맡기시려면 메타 AI 광고 운영이 들어간 월 관리 성장이 맞습니다.':'영상을 한 달 10편 넘게 원하시면 12편이 들어간 월 관리 성장이 맞습니다.';}
+  else {p='기본';why='처음이라 인스타 영상부터 해 보시려면 월 관리 기본으로 시작하셔도 됩니다.';}
+  out.innerHTML='<b>월 관리 '+p+'</b>를 권합니다.<br><span>'+why+'</span>';
   document.querySelectorAll('.plan').forEach(function(el){el.classList.toggle('hit',el.dataset.p===p);});
  }
  f.addEventListener('change',run); run();
@@ -733,7 +746,7 @@ f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f)
 document.querySelectorAll('a[href*="ig.me/m/sajang_marketing"],a[href*="pf.kakao.com"]').forEach(function(a){a.addEventListener('click',function(){try{if(window.fbq)fbq('track','Contact')}catch(x){}})});
 })();
 (function(){var h=document.querySelector('#ask [name=plan]');if(!h)return;
-document.querySelectorAll('.plan .cta').forEach(function(b){b.addEventListener('click',function(){h.value=b.closest('.plan').dataset.p+' 단계';});});
+document.querySelectorAll('.plan .cta').forEach(function(b){b.addEventListener('click',function(){h.value='월 관리 '+b.closest('.plan').dataset.p;});});
 document.querySelectorAll('[data-diag],.diag .cta').forEach(function(b){b.addEventListener('click',function(){h.value='무료 계정 진단';var i=document.querySelector('#ask [name=insta]');if(i)setTimeout(function(){i.placeholder='인스타 주소 (무료 진단에 필요해요)';},50);});});})();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
@@ -776,7 +789,7 @@ document.addEventListener("click",function(e){var a=e.target.closest("a[href]");
  if(/pf\.kakao\.com/.test(h))smGC("kakao","카카오톡 상담 누름");
  else if(/ig\.me\/m\//.test(h))smGC("dm","인스타 DM 누름");
  else if(a.hasAttribute("data-diag")||a.closest(".diag"))smGC("diag","무료 진단 누름");
- else if(a.closest(".plan"))smGC("plan","요금 단계 상담 누름");});
+ else if(a.closest(".plan"))smGC("plan","월 관리 상담 누름");});
 /* 관리자 메뉴: 바닥글 "관리자" 또는 주소 끝 #admin, 맨 위 로고 빠르게 5번 */
 function admin(){if(window.smAdminOpen)return smAdminOpen();var s=document.createElement("script");s.src="admin.js?v=1";document.body.appendChild(s)}
 var n=0,t=0,lg=document.querySelector(".nav .logo");
@@ -800,4 +813,4 @@ addEventListener("hashchange",function(){if(location.hash==="#admin")admin()});
  requestAnimationFrame(tick)})();
 </script>
 <script>(()=>{const go=()=>document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('ko-KR');if(k<1)requestAnimationFrame(f)})(t0)});setTimeout(go,300);
-document.querySelectorAll('.rpb span').forEach(s=>{const w=parseFloat(getComputedStyle(s).getPropertyValue('--w'))/100;s.style.setProperty('--wn',w)});})();</script></body></html>
+document.querySelectorAll('.rpb span').forEach(s=>{const w=parseFloat(getComputedStyle(s).getPropertyValue('--w'))/100;s.style.setProperty('--wn',w)});})();</script><script>(function(){var h=document.querySelector('#ask [name=plan]');document.querySelectorAll('[data-one]').forEach(function(b){b.addEventListener('click',function(){if(h)h.value='단일 상품: '+b.dataset.one;});});})();</script></body></html>
