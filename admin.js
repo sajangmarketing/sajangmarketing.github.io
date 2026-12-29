@@ -8,7 +8,7 @@ const ROWS=[["홈페이지 방문","/"],["상담 신청 접수","lead"],["카카
 const AD=[["광고 보고 들어옴","ad"],["광고 손님 상담 신청","ad-lead"],["광고 손님 카톡 누름","ad-kakao"],["광고 손님 DM 누름","ad-dm"]];
 const SRC=[["메타 광고","meta"],["인스타그램","ig"],["페이스북","fb"],["네이버","naver"],["구글","google"],["카카오톡·다음","kakao"],["다른 사이트","etc"],["주소 직접·기타","direct"]];
 const CMP=[["잠재고객(홈페이지 문의) 광고",["120252288782960185","sajang_lead"]],["메시지 상담 광고",["120252273008590185","sajang_msg"]]];
-const SEE=[["강조 칸","wake"],["하는 일","doing"],["영상","shorts"],["광고 링크","direct"],["요금","plans"],["자주 묻는 질문","faq"],["무료 진단","diag"],["상담 문의","contact"]];
+const SEE=[["강조 칸","wake"],["하는 일","doing"],["영상","shorts"],["요금","plans"],["자주 묻는 질문","faq"],["상담 문의","contact"]];
 const PER=[["오늘","today"],["7일","week"],["30일","month"],["전체",""]];
 const css=`
 .adm{position:fixed;inset:0;z-index:200;background:rgba(15,13,13,.72);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}
