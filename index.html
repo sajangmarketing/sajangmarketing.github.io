@@ -599,7 +599,7 @@ fbq('init',id);fbq('track','PageView');})();
 <section class="hero full" style="padding:0"><div class="bgimg"><div class="vis" id="vis3"><div class="stage3"><div class="hv hv1"><div class="rp r1"><div class="rph"><i></i><i></i><i></i><span>월간 보고서</span><em class="ex">예시</em></div>
 <div class="rpk"><div><span>도달</span><b data-n="12480">0</b></div><div><span>영상 조회</span><b data-n="8920">0</b></div><div><span>전화·길찾기</span><b data-n="146">0</b></div><div><span>상담 문의</span><b data-n="9">0</b></div></div>
 <div class="rpc"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="a" d="M0,80 C40,74 60,76 90,62 S150,46 180,48 S240,24 300,12 L300,90 L0,90Z"/><path class="l" d="M0,80 C40,74 60,76 90,62 S150,46 180,48 S240,24 300,12"/></svg></div>
-<div class="rpb"><span style="--w:78%">릴스</span><span style="--w:56%">광고</span><span style="--w:40%">홈페이지</span></div></div><div class="ph p1"><div class="phs"><video class="hvid" src="shorts/hero_kd.mp4" poster="shorts/hero_kd.jpg" muted loop playsinline autoplay preload="auto"></video></div></div><span class="tag o t1">▶ 촬영 없이 만든 광고 영상</span><span class="tag g t2">● 이번 주 업로드 완료</span></div></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>가만히 있으면,<br><span class="hl">손님은 옆 가게로 갑니다.</span></h1><div style="height:22px"></div><p class="lead"><b style="color:var(--fg);font-weight:900">장사를 아는 사람이 마케팅을 합니다.</b><br>대구에서 가게를 10년째 하면서, 제 가게에 직접 써 본 방법만 씁니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>내 가게 무료 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금부터 보기</a></div></div></section>
+<div class="rpb"><span style="--w:78%">릴스</span><span style="--w:56%">광고</span><span style="--w:40%">홈페이지</span></div></div><div class="ph p1"><div class="phs"><video class="hvid" src="shorts/hero_kd.mp4" poster="shorts/hero_kd.jpg" muted loop playsinline autoplay preload="auto"></video></div></div><span class="tag o t1">▶ 촬영 없이 만든 광고 영상</span><span class="tag g t2">● 이번 주 업로드 완료</span></div></div></div><div class="wrap" style="position:relative"><div class="sticker">현역 사장<br>마케터</div><p class="eyebrow">RESTAURANT MARKETING · 전국</p><div style="height:18px"></div><h1>가만히 있으면,<br><span class="hl">손님은 옆 가게로 갑니다.</span></h1><div style="height:22px"></div><p class="lead"><b style="color:var(--fg);font-weight:900">장사를 아는 사람이 마케팅을 합니다.</b><br>대구에서 가게를 10년째 하면서, 제 가게에 직접 써 보고 성공한 방법만 사용합니다.</p><div class="btns"><a class="cta" href="#contact" data-diag>내 가게 무료 진단 받기 ↗</a><a class="cta ghost" href="#plans">요금부터 보기</a></div></div></section>
 <div class="trust"><div class="wrap">
  <div class="s"><b><span data-count="10">10</span><small>년차</small></b><span class="lb">가게 운영</span></div>
  <div class="s"><b><span data-count="4">4</span><small>년차</small></b><span class="lb">고깃집 직접 운영</span></div>
@@ -770,13 +770,17 @@ if(!skip){
   if(cp)send({path:"cmp-"+cp,title:"캠페인 "+cp,event:true});};
  document.head.appendChild(g);
 }
+/* 어디까지 내려 봤나: 칸이 화면에 들어오면 한 번만 셈 */
+if(!skip&&"IntersectionObserver"in window){var SEEN={},NM={wake:"강조 칸",doing:"하는 일",who:"누가 하나요",shorts:"영상",direct:"광고 링크",plans:"요금",faq:"자주 묻는 질문",diag:"무료 진단",contact:"상담 문의"};
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var k=en.target.id||(en.target.classList.contains("wake")?"wake":"");if(!k||SEEN[k])return;SEEN[k]=1;io.unobserve(en.target);smGC("see-"+k,NM[k]+"까지 봄")})},{rootMargin:"-45% 0px -45% 0px"});
+ addEventListener("DOMContentLoaded",function(){Object.keys(NM).forEach(function(k){var el=k=="wake"?document.querySelector("section.wake"):document.getElementById(k);if(el)io.observe(el)})});}
 document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");
  if(/pf\.kakao\.com/.test(h))smGC("kakao","카카오톡 상담 누름");
  else if(/ig\.me\/m\//.test(h))smGC("dm","인스타 DM 누름");
  else if(a.hasAttribute("data-diag")||a.closest(".diag"))smGC("diag","무료 진단 누름");
  else if(a.closest(".plan"))smGC("plan","월 관리 상담 누름");});
 /* 관리자 메뉴: 바닥글 "관리자" 또는 주소 끝 #admin, 맨 위 로고 빠르게 5번 */
-function admin(){if(window.smAdminOpen)return smAdminOpen();var s=document.createElement("script");s.src="admin.js?v=1";document.body.appendChild(s)}
+function admin(){if(window.smAdminOpen)return smAdminOpen();var s=document.createElement("script");s.src="admin.js?v=2";document.body.appendChild(s)}
 var n=0,t=0,lg=document.querySelector(".nav .logo");
 if(lg)lg.addEventListener("click",function(e){var x=Date.now();n=x-t<700?n+1:1;t=x;if(n>=5){e.preventDefault();n=0;admin()}});
 document.getElementById("admLink").addEventListener("click",function(e){e.preventDefault();admin()});

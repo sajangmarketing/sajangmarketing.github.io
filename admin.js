@@ -8,6 +8,7 @@ const ROWS=[["홈페이지 방문","/"],["상담 신청 접수","lead"],["카카
 const AD=[["광고 보고 들어옴","ad"],["광고 손님 상담 신청","ad-lead"],["광고 손님 카톡 누름","ad-kakao"],["광고 손님 DM 누름","ad-dm"]];
 const SRC=[["메타 광고","meta"],["인스타그램","ig"],["페이스북","fb"],["네이버","naver"],["구글","google"],["카카오톡·다음","kakao"],["다른 사이트","etc"],["주소 직접·기타","direct"]];
 const CMP=[["잠재고객(홈페이지 문의) 광고",["120252288782960185","sajang_lead"]],["메시지 상담 광고",["120252273008590185","sajang_msg"]]];
+const SEE=[["강조 칸","wake"],["하는 일","doing"],["누가 하나요","who"],["영상","shorts"],["광고 링크","direct"],["요금","plans"],["자주 묻는 질문","faq"],["무료 진단","diag"],["상담 문의","contact"]];
 const PER=[["오늘","today"],["7일","week"],["30일","month"],["전체",""]];
 const css=`
 .adm{position:fixed;inset:0;z-index:200;background:rgba(15,13,13,.72);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}
@@ -69,6 +70,8 @@ function panel(){
   <p class="s">사장마케팅 홈페이지만 셉니다. 덕산뒷고기 홈페이지 숫자는 들어가지 않습니다.</p>
   <div class="tabs">${PER.map(p=>`<button type="button" data-p="${p[1]}" aria-pressed="${p[1]===period}">${p[0]}</button>`).join("")}</div>
   <table><tbody>${tb(ROWS)}</tbody></table>
+  <h3 class="h3">어디까지 내려 봤나 (방문 중 몇 %)</h3>
+  <table><tbody id="admSee">${SEE.map(r=>`<tr class="sub"><td>${r[0]}까지</td><td class="n">…</td></tr>`).join("")}</tbody></table>
   <h3 class="h3">그중 메타 광고로 온 손님</h3>
   <table><tbody>${tb(AD)}</tbody></table>
   <h3 class="h3">어디서 들어왔나 (유입처)</h3>
@@ -84,6 +87,8 @@ function panel(){
   const num=v=>+String(v).replace(/[^0-9]/g,"")||0;
   Promise.all(SRC.map(r=>count("src-"+r[1]))).then(vs=>{const n=vs.map(num),t=n.reduce((a,b)=>a+b,0);
     root&&root.querySelectorAll("#admSrc tr").forEach((tr,i)=>{tr.querySelector(".n").textContent=vs[i]==="?"?"?":n[i]+(t?` (${Math.round(n[i]/t*100)}%)`:"");if(!n[i]&&vs[i]!=="?")tr.style.opacity=".45"})});
+  Promise.all([count("/"),...SEE.map(r=>count("see-"+r[1]))]).then(vs=>{const v0=num(vs[0]);
+    root&&root.querySelectorAll("#admSee tr").forEach((tr,i)=>{const v=vs[i+1];tr.querySelector(".n").textContent=v==="?"?"?":num(v)+(v0?` (${Math.round(num(v)/v0*100)}%)`:"")})});
   root.querySelectorAll("#admCmp tr").forEach(async tr=>{const vs=await Promise.all(tr.dataset.k.split(",").map(c=>count("cmp-"+c)));
     const t=vs.map(num).reduce((a,b)=>a+b,0);tr.querySelector(".n").textContent=vs.includes("?")?"?":t;if(!t&&!vs.includes("?"))tr.style.opacity=".45"});
 }
