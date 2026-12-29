@@ -639,8 +639,13 @@ footer{opacity:.8}
 .hero.full:after{z-index:1;background:linear-gradient(180deg,rgba(10,10,10,.35) 0%,rgba(10,10,10,.55) 50%,#0A0A0A 100%)!important}
 .hero.full:before{z-index:1}
 .hero.full .wrap{z-index:2}
+.hero.full h1{max-width:none!important}@media(min-width:761px){.hero.full h1{white-space:nowrap}}
 @media(max-width:760px){.hero.full{min-height:76svh!important}.hero.full .wrap{padding-top:110px!important;padding-bottom:44px!important}}
-@media(min-width:761px){.hbg{background-image:url(shorts/hero_bg_pc.jpg)}.hero.full:before{background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,.1) 75%)!important}}
+@media(min-width:761px){.hbg{left:auto;right:0;width:56%;background-image:url(shorts/hero_bg_pc.jpg)}
+.hbg video{object-position:center 30%}
+.hbg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0A0A0A 0%,rgba(10,10,10,.55) 22%,rgba(10,10,10,0) 50%),linear-gradient(180deg,rgba(10,10,10,0) 70%,#0A0A0A 100%);z-index:1}
+.hero.full:before{background:none!important}.hero.full:after{background:linear-gradient(180deg,rgba(10,10,10,0) 80%,#0A0A0A 100%)!important}
+.hero.full .wrap h1,.hero.full .lead{max-width:52%!important;text-shadow:0 2px 18px rgba(0,0,0,.6)}}
 </style></head><body>
 
 <div class="topline">내 가게로 먼저 해 보고, <b>효과 본 것만</b> 해 드립니다</div>
